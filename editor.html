@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IS Space Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+    <div class="stars"></div>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <h2>🛸 Navigation</h2>
+            <button onclick="chapter1()">📍 บทที่ 1: บทนำ</button>
+            <button onclick="chapter2()">📍 บทที่ 2: เอกสารที่เกี่ยวข้อง</button>
+            <button onclick="chapter3()">📍 บทที่ 3: วิธีดำเนินงาน</button>
+            <button onclick="chapter4()">📍 บทที่ 4: ผลการดำเนินงาน</button>
+            <button onclick="chapter5()">📍 บทที่ 5: สรุปผล</button>
+
+            <button class="btn-export" onclick="exportToWord()">📥 ส่งออกยานเป็น Word</button>
+        </aside>
+
+        <main class="content">
+            <div class="paper" id="page">
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

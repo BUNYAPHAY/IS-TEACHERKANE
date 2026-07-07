@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IS M.5 TEACHERKAN - Space Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+    <div class="stars"></div>
+
+    <main class="home">
+        <h1>🚀 IS M.5 TEACHERKAN</h1>
+        <p>🛸 ยานแม่แห่งการจัดทำรายงานวิชา IS ออนไลน์ 🛸</p>
+
+        <div class="home-buttons">
+            <button id="newBtn" class="btn-space-secondary">💫 เริ่มโครงงานใหม่</button>
+            <button id="startBtn" class="btn-space-primary">🌌 พิมพ์งานต่อจากเดิม</button>
+        </div>
+    </main>
+
+    <script>
+        // ทำงานต่อจากเดิม
+        document.getElementById("startBtn").addEventListener("click", () => {
+            window.location.href = "editor.html";
+        });
+
+        // เริ่มใหม่ (เคลียร์ความจำก่อน)
+        document.getElementById("newBtn").addEventListener("click", () => {
+            if (confirm("คุณต้องการลบข้อมูลเก่าทั้งหมดเพื่อเริ่มทำโครงงานใหม่ใช่หรือไม่?")) {
+                localStorage.clear();
+                window.location.href = "editor.html";
+            }
+        });
+    </script>
+
+</body>
+
+</html>
